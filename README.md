@@ -25,7 +25,7 @@
         Cada recorte atropelado desvenda um pedaço da minha trajetória profissional.
       </p>
       <p>
-        Foi construído em 3 dias com o Claude, usando os créditos que ganhei no hackathon do <b>Claude Impact Lab Rio</b>, e hoje sigo editando o conteúdo mais à mão.
+        Foi construído em 3 dias com o Claude para formular a base, usando os créditos que ganhei no hackathon do <b>Claude Impact Lab Rio</b>, e hoje finalizo ele com uma promoção do Claude Pro, após isso seguirei editando o conteúdo mais à mão.
       </p>
       <p align="center">
         <a href="https://marinamicas.github.io/portfolio/"><img src="https://img.shields.io/badge/%E2%96%B6%20Press%20Start-Explorar%20o%20portf%C3%B3lio-9964CB?style=for-the-badge" alt="Explorar o portfólio" /></a>
@@ -124,10 +124,10 @@ Em paralelo, aprofundo meus estudos em **inteligência artificial**, **ciência 
 
 | Ano | Curso | Instituição |
 | :-- | :-- | :-- |
+| 2026 | Formação em Arte e Tecnologia | Escola Brasileira de Arte e Tecnologia (EBAT), polo Rio de Janeiro |
 | 2022 | Pós-graduação em Inteligência Artificial e Aprendizagem de Máquina | PUC Minas |
 | 2012 | Licenciatura em Computação | FEUC |
 | 2010 | Tecnólogo em Sistemas de Informação | FAETERJ-Rio |
-| — | Formação em Arte e Tecnologia | Escola Brasileira de Arte e Tecnologia (EBAT), polo Rio de Janeiro |
 
 <details>
 <summary><b>🚀 Projetos em destaque</b> (clique para expandir)</summary>
