@@ -152,8 +152,8 @@ Em paralelo, aprofundo meus estudos em **inteligência artificial**, **ciência 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=marinamicas&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight&title_color=9964CB&icon_color=9964CB&locale=pt-br" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marinamicas&layout=compact&hide_border=true&theme=tokyonight&title_color=9964CB&locale=pt-br" alt="Linguagens mais usadas" />
+<img height="170" src="https://raw.githubusercontent.com/marinamicas/marinamicas/output/github-stats.svg" alt="GitHub stats" />
+<img height="170" src="https://raw.githubusercontent.com/marinamicas/marinamicas/output/top-langs.svg" alt="Linguagens mais usadas" />
 
 <img src="https://streak-stats.demolab.com?user=marinamicas&theme=tokyonight&hide_border=true&ring=9964CB&fire=9964CB&currStreakLabel=9964CB&locale=pt_BR" alt="GitHub streak" />
 
