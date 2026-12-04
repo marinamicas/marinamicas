@@ -1,23 +1,32 @@
-name: Generate Datas
+name: Gerar cobrinha das contribuições
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+  schedule: # a cada 12 horas
+    - cron: "0 */12 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
 
 jobs:
-  build:
-    name: Jobs to update datas
+  generate:
+    name: Atualizar animação da cobrinha
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      # Snake Animation
-      - uses: Platane/snk@master
-        id: snake-gif
+      - name: Gerar SVGs da cobrinha
+        uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: marinamicas
-          svg_out_path: dist/github-contribution-grid-snake.svg
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#9964CB&color_dots=#161b22,#3b1a5c,#6E22B5,#9964CB,#c9a7eb
 
-      - uses: crazy-max/ghaction-github-pages@v2.1.3
+      - name: Publicar na branch output
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
